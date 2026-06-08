@@ -1,0 +1,68 @@
+:root {
+    --bg-color: #121214;
+    --card-bg: #202024;
+    --primary: #8257E5;
+    --success: #04D361;
+    --danger: #E11D48;
+    --text-main: #E1E1E6;
+    --text-sec: #A8A8B3;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-main);
+    display: flex;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+/* Container principal para simular tela de celular */
+.app-container {
+    width: 100%;
+    max-width: 400px;
+    background-color: var(--card-bg);
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+}
+
+h1, h2 {
+    text-align: center;
+    color: var(--text-main);
+}
+
+input, select, button {
+    width: 100%;
+    padding: 1rem;
+    border-radius: 8px;
+    border: none;
+    font-size: 1rem;
+    margin-top: 0.5rem;
+}
+
+input, select {
+    background-color: var(--bg-color);
+    color: var(--text-main);
+    border: 1px solid #323238;
+}
+
+button {
+    background-color: var(--primary);
+    color: #FFF;
+    font-weight: bold;
+    cursor: pointer;
+    transition: filter 0.2s;
+}
+
+button:hover {
+    filter: brightness(1.1);
+}
